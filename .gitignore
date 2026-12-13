@@ -1,0 +1,5 @@
+__pycache__/
+*.p2s
+*.iso
+*.bin
+.DS_Store
